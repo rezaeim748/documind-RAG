@@ -1,0 +1,37 @@
+[
+  {
+    "question": "What diagnostic metrics are used to evaluate visual SLAM trajectories?",
+    "expected_doc_title": "Visual SLAM Benchmarking Guide",
+    "expected_keywords": ["ATE", "RPE", "tracking coverage"]
+  },
+  {
+    "question": "Why can monocular ORB-SLAM3 not directly observe absolute metric scale?",
+    "expected_doc_title": "Visual SLAM Benchmarking Guide",
+    "expected_keywords": ["monocular", "inertial", "scale"]
+  },
+  {
+    "question": "How does loop closure reduce drift in visual SLAM?",
+    "expected_doc_title": "Visual SLAM Benchmarking Guide",
+    "expected_keywords": ["loop closure", "drift", "pose-graph"]
+  },
+  {
+    "question": "Why use RabbitMQ and MinIO in a FastAPI backend architecture?",
+    "expected_doc_title": "FastAPI Asynchronous Backend Architecture",
+    "expected_keywords": ["RabbitMQ", "MinIO", "timeouts"]
+  },
+  {
+    "question": "What role do Pydantic models play in FastAPI?",
+    "expected_doc_title": "FastAPI Asynchronous Backend Architecture",
+    "expected_keywords": ["Pydantic", "validate", "OpenAPI"]
+  },
+  {
+    "question": "How does Reciprocal Rank Fusion improve RAG retrieval?",
+    "expected_doc_title": "Hybrid RAG and Evaluation Methodology",
+    "expected_keywords": ["BM25", "cosine", "RRF"]
+  },
+  {
+    "question": "What is the difference between Recall@k and MRR in RAG evaluation?",
+    "expected_doc_title": "Hybrid RAG and Evaluation Methodology",
+    "expected_keywords": ["Recall@k", "MRR", "rank"]
+  }
+]
